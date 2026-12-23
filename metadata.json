@@ -1,0 +1,6 @@
+{
+  "name": "NetRota",
+  "description": "Haftalık çalışma planı, eksik konu takibi ve ders bazlı net/soru sayacı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
